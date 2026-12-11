@@ -3,5 +3,3 @@ name = "aoc2026"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.100.0"
-
-[dependencies]
