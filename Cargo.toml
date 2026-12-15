@@ -3,3 +3,7 @@ name = "aoc2026"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.100.0"
+
+[dependencies]
+derive_more = { version = "2.1.1", features = ["full"] }
+itertools = "0.16.0"
